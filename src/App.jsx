@@ -31,7 +31,7 @@ function App() {
 
   return (
     <div className={styles.telaApp}>
-      <h1 className={styles.tituloApp}>Meu E-commerce</h1>
+      <h1 className={styles.tituloApp}>Shopee</h1>
 
       <Carrinho itens={itensNoCarrinho} />
     </div>
